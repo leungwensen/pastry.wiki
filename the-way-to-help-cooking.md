@@ -4,7 +4,7 @@ first, you need a copy of recipe and materials：
 
     $ git clone https://github.com/leungwensen/pastry.git
 
-then the kitchenware:
+then the cooker:
 
     $ cd /path/to/pastry
     $ npm install
@@ -66,3 +66,5 @@ more on this topic: [A successful Git branching model](http://nvie.com/posts/a-s
 
     branch for managing resources.  
     checkout from `master`, merge into all branches if needed.
+
+enjoy cooking!
