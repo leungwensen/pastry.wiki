@@ -28,8 +28,8 @@ then use pastry like this:
 var PT = require('pastry');
 ```
 
-## do not want the big whole piece of pastry
-you can DIY:
+## do not want the whole all pieces of pastry
+you can get some pieces of it like this:
 ```
 $ cd /path/to/pastry
 $ ./bin/js/concat.js -f array,json -t /path/to/target-file.js -m
