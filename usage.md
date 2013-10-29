@@ -1,4 +1,3 @@
-
 ## download
 ```
 $ git clone https://github.com/leungwensen/pastry.git
@@ -29,7 +28,7 @@ then use pastry like this:
 var PT = require('pastry');
 ```
 
-## do not want the big piece of pastry
+## do not want the big whole piece of pastry
 you can DIY:
 ```
 $ cd /path/to/pastry
