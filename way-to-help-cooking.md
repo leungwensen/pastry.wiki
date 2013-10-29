@@ -36,7 +36,7 @@ now you have wrote your testing scripts, so just eat them!
 
 after that, please commit and send me pull requests!
 
-## still boring things to know. you can ignore this as you wish though.
+## still boring things to know. you can ignore this as you wish.
 
 ### branches
 
