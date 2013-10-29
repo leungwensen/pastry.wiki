@@ -15,7 +15,7 @@ notice that, in package.json > devDependencies, you can find:
 
 yes, `to cook a pastry, you need a pastry`.
 
-## where to place the unpackaged cookies you just made?
+## where to place the unpacked cookie you just made?
 
     $ cd /path/to/pastry
     $ ls js/
@@ -23,20 +23,20 @@ yes, `to cook a pastry, you need a pastry`.
 
 as you see, you would want to name your new cookie like this: `js/pastry.xxx.js` or `scss/pastry.xxx.scss`.
 
-## try one first by yourself!
+## try first by yourself before sharing!
 
-of course you do not want to poison some one else. so you've got to be sure of the safety. check the quality control of pastry here:
+of course you do not want to poison others, so you must insure the safety. Check the quality control of pastry here:
 
     $ cd /path/to/pastry
     $ ls spec/
 
-now you have wrote your testing scripts, so just eat them!
+After you write your testing scripts, so just eat them!
 
     $ grunt
 
 after that, please commit and send me pull requests!
 
-## still boring things to know. you can ignore this as you wish.
+## Some things you may want to know.
 
 ### branches
 
@@ -67,4 +67,4 @@ more on this topic: [A successful Git branching model](http://nvie.com/posts/a-s
     branch for managing resources.  
     checkout from `master`, merge into all branches if needed.
 
-enjoy cooking!
+enjoy your cooking!
