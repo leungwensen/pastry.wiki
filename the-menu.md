@@ -35,14 +35,86 @@ for more info, checkout [test files](https://github.com/leungwensen/pastry/tree/
 
 #### pastry.object.js
 
+    object.hasKey(key) || object.has(key)
+
+    object.forEach(callback[, thisObj]) || object.each(callback[, thisObj])
+
+    Object.keys(obj)
+
+    object.keys()
+
+    Object.values(obj)
+
+    object.values()
+
+    object.hasValue(value) || object.hasVal(value)
+
 #### pastry.number.js
+
+    number.stringf([option])
 
 #### pastry.function.js
 
 #### pastry.array.js
 
+    array.indexOf(searchElement[, fromIndex])
+
+    array.lastIndexOf(searchElement[, fromIndex])
+
+    array.every(callback[, thisObj])
+
+    array.filter(callback[, thisObj])
+
+    array.forEach(callback[, thisObj]) || array.each(callback[, thisObj])
+
+    array.map(callback[, thisObj])
+
+    array.some(callback[, thisObj])
+
+    array.reduce(callback[, thisObj])
+
+    array.reduceRight(callback[, thisObj])
+
+    array.binarySearch(element, compareFunc)
+
+    array.remove([fromIndex[, toIndex]])
+
+    array.replace(element, withElement)
+
+    array.intersection(that)
+
+    array.complement(that)
+
+    array.intersection(that)
+
+    array.uniq()
+
 #### pastry.json.js
 
+    PT.JSON.stringify(value)
+
+    PT.JSON.parse(string)
+
 #### pastry.enviroment.js
+
+    PT.initUA()
+
+    PT.PL || PT.platform
+
+    PT.PLUG || PT.plugins
+
+    PT.VER || PT.versions
+
+    PT.HOST
+
+    PT.DOC
+
+    PT.UA || PT.userAgent
+
+    PT.detectPL(platformStr)
+
+    PT.detectPLUG(plugins)
+
+    PT.detectVer(userAgent)
 
 ### todo list
