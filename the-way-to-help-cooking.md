@@ -1,4 +1,4 @@
-## how to setup your kitchen:
+### how to setup your kitchen:
 
 first, you need a copy of recipe and materials：
 
@@ -15,7 +15,7 @@ notice that, in package.json > devDependencies, you can find:
 
 yes, `to cook a pastry, you need a pastry`.
 
-## where to place the unpacked cookie you just made?
+### where to place the unpacked cookie you just made?
 
     $ cd /path/to/pastry
     $ ls js/
@@ -23,7 +23,7 @@ yes, `to cook a pastry, you need a pastry`.
 
 as you see, you would want to name your new cookie like this: `js/pastry.xxx.js` or `scss/pastry.xxx.scss`.
 
-## try first by yourself before sharing!
+### try first by yourself before sharing!
 
 of course you do not want to poison others, so you must insure the safety. Check the quality control of pastry here:
 
@@ -36,9 +36,9 @@ After you write your testing scripts, so just eat them!
 
 after that, please commit and send me pull requests!
 
-## Some things you may want to know.
+### Some things you may want to know.
 
-### branches
+#### branches
 
 more on this topic: [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 
