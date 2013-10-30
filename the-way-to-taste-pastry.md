@@ -39,7 +39,6 @@ and then you will have a piece of pastry with array and json functions only! goo
 
 to know a little bit more about the DIY thing, just:
 
-    $ cd /path/to/pastry
     $ ./bin/js/concat.js -help
 
 enjoy it!
