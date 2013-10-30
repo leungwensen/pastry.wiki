@@ -15,13 +15,13 @@ notice that, in package.json > devDependencies, you can find:
 
 yes, `to cook a pastry, you need a pastry`.
 
-### where to place the unpacked cookie you just made?
+### where to place the unpacked pastry you just made?
 
     $ cd /path/to/pastry
     $ ls js/
     $ ls scss/
 
-as you see, you would want to name your new cookie like this: `js/pastry.xxx.js` or `scss/pastry.xxx.scss`.
+as you see, you would want to name your new pastry like this: `js/pastry.xxx.js` or `scss/pastry.xxx.scss`.
 
 ### try first by yourself before sharing!
 
