@@ -11,7 +11,7 @@ then the cooker:
 
 notice that, in package.json > devDependencies, you can find:
 
-    "pastry" : "~0.0.2",
+    "pastry" : "*",
 
 yes, `to cook a pastry, you need a pastry`.
 
