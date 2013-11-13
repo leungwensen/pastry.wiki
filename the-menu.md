@@ -1,4 +1,3 @@
-
 for more info, checkout [test files](https://github.com/leungwensen/pastry/tree/master/spec) or [documents](https://github.com/leungwensen/pastry/tree/master/doc) or the [source code](https://github.com/leungwensen/pastry/tree/master/js)
 
 ### done list
@@ -92,6 +91,23 @@ for more info, checkout [test files](https://github.com/leungwensen/pastry/tree/
     PT.detectPL(platformStr)
     PT.detectPLUG(plugins)
     PT.detectVer(userAgent)
+```
+
+#### pastry.querystring.js
+
+```javascript
+    PT.QueryStr.parse(qs)
+    PT.QueryStr.stringify(object)
+    PT.QueryStr.escape(str)
+    PT.QueryStr.unescape(str)
+```
+
+#### pastry.io.js
+
+```javascript
+    PT.ajax(uri, option)
+    PT.get(uri, option)
+    PT.post(uri, option)
 ```
 
 ### todo list
