@@ -2,11 +2,11 @@
 
 ## 代码规范
 
-* [coding standard javascript zh-s](coding-standard-javascript.zh-s)
+* [代码规范：javascript](coding-standard-javascript.zh-s)
 
 ## 设计
 
-* [directory structure zh-s](design-directory-structure.zh-s)
+* [设计：目录结构](design-directory-structure.zh-s)
 
 ## 接口
 
