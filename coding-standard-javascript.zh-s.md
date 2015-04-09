@@ -1,23 +1,7 @@
-# 编码规范
-
-## 目录结构
-```bash
-    ./Gruntfile.js -- gruntjs配置文件
-    ./README.md    -- readme文件
-    ./benchmark/   -- 性能测试
-    ./bin/         -- 脚本集
-    ./demo/        -- demo集
-    ./dist/        -- 构建中间产物(用于测试、性能测试、debug)
-    ./doc/         -- 文档
-    ./package.json -- npm配置文档
-    ./release/     -- 发布
-    ./src/         -- 源代码
-    ./test/        -- 测试代码
-```
+# javascript编码规范（中文版）
 
 ## 注释
 
-### js
 ```bash
 sample.js:
 
@@ -62,7 +46,6 @@ sample.js:
 
 ### 文件命名
 
-#### js
 ```bash
     驼峰式;
     普通文件以小写开头，类文件以大写开头;
@@ -71,7 +54,6 @@ sample.js:
 
 ### 变量命名
 
-#### js
 ```bash
     驼峰式;
     普通变量以小写开头，类变量以大写开头;

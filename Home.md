@@ -1,7 +1,1 @@
-# pastry
-
-## coding standard
-
-* [zh-s](coding-standard.zh-s)
-* [en](coding-standard.en)
-
+home.zh-s.md
